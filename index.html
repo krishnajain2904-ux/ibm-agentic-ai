@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InteriorAI — Design Your Dream Space</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ───────────── NAVIGATION ───────────── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <span class="logo-icon">✦</span>
+        <span class="logo-text">Interior<span class="accent">AI</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#" class="btn btn-primary open-chat">Start Designing Free</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ───────────── HERO ───────────── -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+    <div class="container hero-content">
+      <div class="badge">✦ Powered by IBM watsonx AI</div>
+      <h1 class="hero-title">
+        Design Beautiful<br />
+        Interiors with<br />
+        <span class="gradient-text">Artificial Intelligence</span>
+      </h1>
+      <p class="hero-sub">
+        Transform any room in seconds. Describe your vision, upload a photo, and
+        let our AI architect craft a personalised interior design — instantly.
+      </p>
+      <div class="hero-cta">
+        <a href="#" class="btn btn-primary btn-lg open-chat">Start Designing Free</a>
+        <a href="#how-it-works" class="btn btn-outline btn-lg">Watch Demo ▶</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">50K+</span><span class="stat-label">Rooms Designed</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">4.9★</span><span class="stat-label">User Rating</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">120+</span><span class="stat-label">Design Styles</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="room-card room-card--main">
+        <div class="room-preview">
+          <div class="room-scene">
+            <div class="scene-wall"></div>
+            <div class="scene-floor"></div>
+            <div class="scene-sofa"></div>
+            <div class="scene-table"></div>
+            <div class="scene-lamp"></div>
+            <div class="scene-plant"></div>
+            <div class="scene-art"></div>
+          </div>
+        </div>
+        <div class="room-card-info">
+          <span class="room-style-tag">Scandinavian Modern</span>
+          <span class="room-ai-badge">AI Generated</span>
+        </div>
+      </div>
+      <div class="floating-card fc-1">
+        <div class="fc-icon">🎨</div>
+        <div class="fc-text"><strong>Palette applied</strong><br /><span>Nordic Whites</span></div>
+      </div>
+      <div class="floating-card fc-2">
+        <div class="fc-icon">⚡</div>
+        <div class="fc-text"><strong>Generated in</strong><br /><span>2.3 seconds</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── LOGOS ───────────── -->
+  <section class="logos-strip">
+    <div class="container">
+      <p class="logos-label">Trusted by designers at</p>
+      <div class="logos-row">
+        <span>HOUZZ</span>
+        <span>IKEA Studio</span>
+        <span>Wayfair Pro</span>
+        <span>Dezeen</span>
+        <span>Architectural Digest</span>
+        <span>Design Within Reach</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── FEATURES ───────────── -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge">Features</div>
+        <h2 class="section-title">Everything you need to design smarter</h2>
+        <p class="section-sub">From concept to completed room — our AI handles every creative step.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card feature-card--highlight">
+          <div class="feature-icon">🧠</div>
+          <h3>AI Style Advisor</h3>
+          <p>Chat with IBM watsonx AI to describe your dream space. Get intelligent suggestions tailored to your taste, budget, and room dimensions.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📸</div>
+          <h3>Room Transformation</h3>
+          <p>Upload a photo of your existing room and watch AI reimagine it across dozens of design styles instantly.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🎨</div>
+          <h3>Colour Palette Generator</h3>
+          <p>Get AI-curated colour schemes that perfectly complement your chosen furniture, lighting, and natural light conditions.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🛋️</div>
+          <h3>Furniture Curation</h3>
+          <p>Receive personalised furniture recommendations sourced from top brands — with live pricing and availability checks.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📐</div>
+          <h3>Space Planning</h3>
+          <p>Enter your room dimensions and receive optimised floor-plan layouts that maximise flow, light, and functionality.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">📤</div>
+          <h3>Export & Share</h3>
+          <p>Export high-resolution mood boards, 3D previews, and shopping lists — ready to share with contractors or family.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── HOW IT WORKS ───────────── -->
+  <section class="section section--alt" id="how-it-works">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge">Process</div>
+        <h2 class="section-title">Design a room in 3 simple steps</h2>
+      </div>
+      <div class="steps-container">
+        <div class="step">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <h3>Describe Your Vision</h3>
+            <p>Tell our AI what you're looking for — style, mood, colours, and budget. Use the live chat in the bottom-right corner to get started instantly.</p>
+          </div>
+          <div class="step-visual sv-1">
+            <div class="chat-bubble cb-left">I want a cosy Japandi living room with warm tones 🏠</div>
+            <div class="chat-bubble cb-right">Perfect! Let me generate 3 concepts for you...</div>
+          </div>
+        </div>
+        <div class="step step--reverse">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <h3>AI Generates Concepts</h3>
+            <p>IBM watsonx AI analyses thousands of design references and generates tailored room concepts, colour palettes, and furniture suggestions.</p>
+          </div>
+          <div class="step-visual sv-2">
+            <div class="concept-chips">
+              <span class="chip chip--active">Japandi Minimal</span>
+              <span class="chip">Warm Nordic</span>
+              <span class="chip">Zen Modern</span>
+            </div>
+            <div class="palette-row">
+              <span class="swatch" style="background:#c8b8a2;"></span>
+              <span class="swatch" style="background:#8b7355;"></span>
+              <span class="swatch" style="background:#4a3728;"></span>
+              <span class="swatch" style="background:#e8ddd0;"></span>
+              <span class="swatch" style="background:#2c2c2c;"></span>
+            </div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <h3>Refine & Export</h3>
+            <p>Tweak any detail through natural conversation. Swap furniture, adjust colours, and export your final design as a complete shopping list or PDF.</p>
+          </div>
+          <div class="step-visual sv-3">
+            <div class="export-options">
+              <div class="export-btn">📄 PDF Mood Board</div>
+              <div class="export-btn">🛒 Shopping List</div>
+              <div class="export-btn">📐 Floor Plan</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── GALLERY ───────────── -->
+  <section class="section" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge">Gallery</div>
+        <h2 class="section-title">AI-designed rooms our users love</h2>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item gi-1">
+          <div class="gallery-overlay"><span>Scandinavian Living</span></div>
+        </div>
+        <div class="gallery-item gi-2">
+          <div class="gallery-overlay"><span>Industrial Loft</span></div>
+        </div>
+        <div class="gallery-item gi-3">
+          <div class="gallery-overlay"><span>Japandi Bedroom</span></div>
+        </div>
+        <div class="gallery-item gi-4">
+          <div class="gallery-overlay"><span>Boho Kitchen</span></div>
+        </div>
+        <div class="gallery-item gi-5">
+          <div class="gallery-overlay"><span>Mid-Century Study</span></div>
+        </div>
+        <div class="gallery-item gi-6">
+          <div class="gallery-overlay"><span>Coastal Dining</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── TESTIMONIALS ───────────── -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge">Testimonials</div>
+        <h2 class="section-title">What designers are saying</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p>"InteriorAI cut my concept phase from days to minutes. The IBM watsonx integration is shockingly good — it actually understands design intent."</p>
+          <div class="testimonial-author"><div class="author-avatar av1">SL</div><div><strong>Sarah L.</strong><span>Interior Designer, Sydney</span></div></div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p>"I redesigned my entire apartment in one afternoon. The AI suggested colour combos I never would have thought of — and they look incredible."</p>
+          <div class="testimonial-author"><div class="author-avatar av2">MK</div><div><strong>Marcus K.</strong><span>Homeowner, Melbourne</span></div></div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p>"Our studio uses InteriorAI for every client project now. The AI chat assistant understands briefs faster than any junior designer I've hired."</p>
+          <div class="testimonial-author"><div class="author-avatar av3">JP</div><div><strong>Jessica P.</strong><span>Principal, Form Studio</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── CTA BANNER ───────────── -->
+  <section class="cta-banner">
+    <div class="container cta-content">
+      <h2>Ready to transform your space?</h2>
+      <p>Join 50,000+ designers and homeowners. Start designing for free today.</p>
+      <a href="#" class="btn btn-white btn-lg open-chat">Start Designing Free →</a>
+    </div>
+  </section>
+
+  <!-- ───────────── FOOTER ───────────── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo"><span class="logo-icon">✦</span><span class="logo-text">Interior<span class="accent">AI</span></span></div>
+          <p>AI-powered interior design for everyone. Powered by IBM watsonx.</p>
+          <div class="social-links">
+            <a href="#">Instagram</a>
+            <a href="#">Pinterest</a>
+            <a href="#">Twitter</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#" class="open-chat">Chat with AI</a></li>
+            <li><a href="#">API</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 InteriorAI. All rights reserved. AI powered by IBM watsonx.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ───────────── IBM WATSONX ORCHESTRATE INTEGRATION ───────────── -->
+  <script>
+    window.wxOConfiguration = {
+      orchestrationID: "9821614ad3e4465d8257f9a44f5bfeb2_cac5a6ae-f026-4369-b670-ed1cb70a91aa",
+      hostURL: "https://au-syd.watson-orchestrate.cloud.ibm.com",
+      rootElementID: "root",
+      deploymentPlatform: "ibmcloud",
+      crn: "crn:v1:bluemix:public:watsonx-orchestrate:au-syd:a/9821614ad3e4465d8257f9a44f5bfeb2:cac5a6ae-f026-4369-b670-ed1cb70a91aa::",
+      chatOptions: {
+        agentId: "8d56d1a9-afd5-4604-adc4-31b4026b7caf",
+      }
+    };
+
+    // Load the wxo widget and keep a reference so buttons can open it
+    window._wxoReady = false;
+    window._wxoPendingOpen = false;
+
+    setTimeout(function () {
+      const script = document.createElement('script');
+      script.src = `${window.wxOConfiguration.hostURL}/wxochat/wxoLoader.js?embed=true`;
+      script.addEventListener('load', function () {
+        wxoLoader.init();
+        window._wxoReady = true;
+
+        // If a button was clicked before the widget finished loading, open now
+        if (window._wxoPendingOpen) {
+          window._wxoPendingOpen = false;
+          window.openWxoChat();
+        }
+      });
+      document.head.appendChild(script);
+    }, 0);
+
+    // Central function called by every "Start Designing Free" button
+    window.openWxoChat = function () {
+      // 1. Try the official wxoLoader API methods
+      if (typeof wxoLoader !== 'undefined') {
+        if (typeof wxoLoader.openChat === 'function') { wxoLoader.openChat(); return; }
+        if (typeof wxoLoader.open     === 'function') { wxoLoader.open();     return; }
+        if (typeof wxoLoader.show     === 'function') { wxoLoader.show();     return; }
+        if (typeof wxoLoader.toggle   === 'function') { wxoLoader.toggle();   return; }
+      }
+
+      // 2. Find and click whatever button the widget injected into the DOM
+      //    (works even when the widget uses a shadow root or custom element)
+      const candidates = [
+        ...document.querySelectorAll('button'),
+        ...document.querySelectorAll('[role="button"]'),
+      ];
+      const launcherBtn = candidates.find(el =>
+        /launch|chat|open|wxo|watson/i.test(el.className + el.id + (el.getAttribute('aria-label') || ''))
+      );
+      if (launcherBtn) { launcherBtn.click(); return; }
+
+      // 3. Widget not ready yet — flag for deferred open after init
+      window._wxoPendingOpen = true;
+    };
+  </script>
+
+  <script src="main.js"></script>
+</body>
+</html>
